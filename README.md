@@ -1,4 +1,4 @@
-# 🧠 AI Research Assistant — Production-Grade RAG System
+# 🧠 AI Research Assistant
 
 An AI research assistant** that performs real-time web search, generates grounded answers with **citations**, and follows a **multi-step orchestration pipeline**.
 
