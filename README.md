@@ -184,8 +184,3 @@ http://127.0.0.1:8000/ask?q=latest AI trends
 
 
 ---
-
-## 👨‍💻 Author
-
-**Madhan Chandrasekar**
-Backend Engineer → AI Systems 🚀
